@@ -30,6 +30,8 @@ def predict():
 
         # Import classifier and ensure resources are loaded
         from app.services import classifier
+import utils.transport
+import utils.session
         classifier.load_resources()
 
         # Preprocess using a single fixed pipeline (RGB, 128x128, no normalization)
