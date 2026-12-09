@@ -4,7 +4,7 @@
   "description": "Express backend for ParseFlow ML + OCR orchestration",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node init && node src/server.js"
   },
   "dependencies": {
     "@clerk/backend": "^3.2.3",
