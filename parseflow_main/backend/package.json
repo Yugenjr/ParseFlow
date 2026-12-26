@@ -9,7 +9,7 @@
   "dependencies": {
     "@clerk/backend": "^3.2.3",
     "@napi-rs/canvas": "^0.1.97",
-    "axios": "^1.6.0",
+    "axios": "^1.22.0",
     "cloudinary": "^2.8.0",
     "cors": "^2.8.5",
     "crypto-js": "^4.2.0",
